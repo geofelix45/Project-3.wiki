@@ -1,4 +1,5 @@
 ## Code Documentation
+[JavaDoc](csweb01.csueastbay.edu/~hg2268)
 
 ## Scrum Project Docs
 ![](https://github.com/geofelix45/Project-3/blob/master/Screenshot%20(108).png)
